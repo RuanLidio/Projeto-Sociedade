@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #ffbf00, #bdc109);
+  color: #fff;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.card {
+  background: #ffffff;
+  color: #111827;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+h1, h2 {
+    font-family: sans-serif;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 20px;
+  color: #4b5563;
+  font-size: large;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+label {
+  font-weight: bold;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.ocorrencia {
+  border: 1px solid #e5e7eb;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 15px;
+  background: #f9fafb;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.ocorrencia p {
+    margin-top: 10px;
+}
+.ocorrencia img {
+  width: 100%;
+  max-width: 300px;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+
+.btn-excluir {
+  background: #dc2626;
+  margin-top: 12px;
+  padding: 10px;
+  align-self: flex-start;
+}
+
+.btn-excluir:hover {
+  background: #b91c1c;
+}

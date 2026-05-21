@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro de Problemas do Bairro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="container">
+    <section class="card">
+      <h1>REGISTRO DE PROBLEMAS</h1>
+      <p>Informe um problema encontrado na comunidade.</p>
+
+      <form id="formProblema">
+        <label>Descrição do problema</label>
+        <textarea id="descricao" placeholder="Ex: Buraco na rua, lixo acumulado..." required></textarea>
+
+        <label>Endereço</label>
+        <input type="text" id="endereco" placeholder="Digite o endereço do problema" required>
+
+        <label>Enviar imagem</label>
+        <input type="file" id="imagem" accept="image/*">
+
+        <button type="submit">Salvar ocorrência</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Ocorrências registradas</h2>
+      <div id="listaProblemas"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
